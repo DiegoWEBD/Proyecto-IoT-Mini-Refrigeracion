@@ -1,0 +1,187 @@
+/* =============================== */
+/*         TEMA GENERAL            */
+/* =============================== */
+
+:root {
+	--bg: #0d1117;
+	--bg-card: #161b22;
+	--bg-card2: #1d2127;
+	--accent: #2ea8ff;
+	--text-main: #ffffff;
+	--text-muted: #9ca3af;
+	--radius: 14px;
+	--font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font);
+	background: var(--bg);
+	color: var(--text-main);
+	-webkit-font-smoothing: antialiased;
+}
+
+.app-root {
+	display: flex;
+	justify-content: center;
+	padding: 32px 16px;
+}
+
+.app-container {
+	width: 100%;
+	max-width: 850px;
+}
+
+/* =============================== */
+/*            HEADER               */
+/* =============================== */
+
+.header {
+	text-align: center;
+	margin-bottom: 32px;
+}
+
+.header h1 {
+	margin: 0;
+	font-size: 2.6rem;
+	font-weight: 700;
+}
+
+.header p {
+	color: var(--text-muted);
+	margin-top: 6px;
+	font-size: 1rem;
+}
+
+.connection {
+	margin-top: 12px;
+	font-size: 0.9rem;
+	color: var(--accent);
+}
+
+/* =============================== */
+/*             CARDS               */
+/* =============================== */
+
+.cards-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 22px;
+}
+
+.card {
+	background: var(--bg-card);
+	padding: 22px;
+	border-radius: var(--radius);
+	border: 1px solid #2a2f37;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+	margin-top: 0;
+	margin-bottom: 16px;
+	font-size: 1.4rem;
+}
+
+.value-display {
+	font-size: 2.4rem;
+	font-weight: 600;
+	margin: 0;
+}
+
+.subtext {
+	margin-top: 4px;
+	font-size: 0.95rem;
+	color: var(--text-muted);
+}
+
+/* =============================== */
+/*            SLIDERS              */
+/* =============================== */
+
+.slider-group {
+	margin-top: 18px;
+}
+
+.slider-group label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 0.92rem;
+	color: var(--text-muted);
+}
+
+input[type='range'] {
+	width: 100%;
+	appearance: none;
+	height: 6px;
+	border-radius: 20px;
+	background: #2a2f37;
+	outline: none;
+}
+
+input[type='range']::-webkit-slider-thumb {
+	appearance: none;
+	width: 18px;
+	height: 18px;
+	background: var(--accent);
+	border-radius: 50%;
+	cursor: pointer;
+}
+
+/* =============================== */
+/*             CHIPS               */
+/* =============================== */
+
+.mode-chip {
+	display: inline-block;
+	margin-top: 6px;
+	padding: 4px 10px;
+	border-radius: 20px;
+	font-size: 0.8rem;
+}
+
+.mode-auto {
+	background: rgba(46, 168, 255, 0.15);
+	color: var(--accent);
+}
+
+.mode-manual {
+	background: rgba(255, 149, 62, 0.15);
+	color: #ffa654;
+}
+
+/* =============================== */
+/*             BOTONES             */
+/* =============================== */
+
+.btn {
+	margin-top: 14px;
+	padding: 10px 16px;
+	border-radius: var(--radius);
+	font-size: 1rem;
+	cursor: pointer;
+	border: none;
+}
+
+.btn-primary {
+	background: var(--accent);
+	color: black;
+	font-weight: 600;
+	width: 100%;
+}
+
+.logs-box {
+	height: 200px;
+	overflow-y: scroll;
+	background: #111;
+	color: #0f0;
+	padding: 10px;
+	font-family: monospace;
+	border-radius: 8px;
+	border: 1px solid #333;
+}
+
+.log-line {
+	font-size: 12px;
+	white-space: pre-wrap;
+}
